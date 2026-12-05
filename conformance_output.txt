@@ -5,28 +5,28 @@ PASS case 3: 1025-byte message raises ValueError, nothing sent
 PASS case 4: 1000 messages back to back, in order, once each (0.4s, resent 0, dropped 0)
 PASS case 6: recv(timeout=0.05) with no traffic returns None in ~50 ms (50-50 ms)
 PASS case 5: three peers at once; each receives only its own messages (peers [1, 2, 3])
-PASS case 7: silent peer reported closed; other peers keep working (closed after ~6s, 110 msgs to the live peer)
-PASS case 8-sim: rtt_ms on a simulated 35 ms path is within 2x of 35 ms (rtt_ms=35.7)
+PASS case 7: silent peer reported closed; other peers keep working (closed after ~6s, 111 msgs to the live peer)
+PASS case 8-sim: rtt_ms on a simulated 35 ms path is within 2x of 35 ms (rtt_ms=35.4)
 SKIP case 8: rtt_ms within 2x of ping (another cluster) (run with --remote HOST PORT against a classmate's VM)
 === conformance checklist at TRANSPORT_LOSS=0.1 ===
 PASS case 1: 1-byte message arrives unchanged 
 PASS case 2: 1024-byte message arrives unchanged 
 PASS case 3: 1025-byte message raises ValueError, nothing sent 
-PASS case 4: 1000 messages back to back, in order, once each (7.5s, resent 976, dropped 1068)
-PASS case 6: recv(timeout=0.05) with no traffic returns None in ~50 ms (50-51 ms)
+PASS case 4: 1000 messages back to back, in order, once each (8.3s, resent 993, dropped 1012)
+PASS case 6: recv(timeout=0.05) with no traffic returns None in ~50 ms (50-50 ms)
 PASS case 5: three peers at once; each receives only its own messages (peers [1, 2, 3])
-PASS case 7: silent peer reported closed; other peers keep working (closed after ~6s, 96 msgs to the live peer)
-PASS case 8-sim: rtt_ms on a simulated 35 ms path is within 2x of 35 ms (rtt_ms=35.9)
+PASS case 7: silent peer reported closed; other peers keep working (closed after ~6s, 108 msgs to the live peer)
+PASS case 8-sim: rtt_ms on a simulated 35 ms path is within 2x of 35 ms (rtt_ms=35.6)
 SKIP case 8: rtt_ms within 2x of ping (another cluster) (run with --remote HOST PORT against a classmate's VM)
 === conformance checklist at TRANSPORT_LOSS=0.2 ===
 PASS case 1: 1-byte message arrives unchanged 
 PASS case 2: 1024-byte message arrives unchanged 
 PASS case 3: 1025-byte message raises ValueError, nothing sent 
-PASS case 4: 1000 messages back to back, in order, once each (20.1s, resent 2195, dropped 2138)
+PASS case 4: 1000 messages back to back, in order, once each (19.6s, resent 2004, dropped 2561)
 PASS case 6: recv(timeout=0.05) with no traffic returns None in ~50 ms (50-50 ms)
 PASS case 5: three peers at once; each receives only its own messages (peers [1, 2, 3])
-PASS case 7: silent peer reported closed; other peers keep working (closed after ~6s, 56 msgs to the live peer)
-PASS case 8-sim: rtt_ms on a simulated 35 ms path is within 2x of 35 ms (rtt_ms=35.4)
+PASS case 7: silent peer reported closed; other peers keep working (closed after ~6s, 68 msgs to the live peer)
+PASS case 8-sim: rtt_ms on a simulated 35 ms path is within 2x of 35 ms (rtt_ms=35.8)
 SKIP case 8: rtt_ms within 2x of ping (another cluster) (run with --remote HOST PORT against a classmate's VM)
 
 ALL CASES PASSED at all three loss settings

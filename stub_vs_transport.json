@@ -1,8 +1,8 @@
 {
  "stub": {
   "sent": 400,
-  "cells_arrived": 370,
-  "blank": 30,
+  "cells_arrived": 362,
+  "blank": 38,
   "host_stats": {}
  },
  "real": {
@@ -10,11 +10,11 @@
   "cells_arrived": 400,
   "blank": 0,
   "host_stats": {
-   "rtt_ms": 0.118,
+   "rtt_ms": 0.121,
    "sent": 400,
    "received": 0,
-   "resent": 391,
-   "dropped": 79,
+   "resent": 367,
+   "dropped": 85,
    "rto_ms": 400.0,
    "queued": 1
   }

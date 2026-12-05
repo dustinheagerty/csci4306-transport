@@ -99,7 +99,6 @@ class Transport:
 
     # ------------------------------------------------------------ public API
     def bind(self, port):
-        self.sock.setsockopt(socket.SOL_SOCKET, socket.SO_REUSEADDR, 1)
         self.sock.bind(("", port))
         self.port = self.sock.getsockname()[1]
         self.listening = True

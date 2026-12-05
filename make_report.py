@@ -10,7 +10,7 @@ from reportlab.lib.units import inch
 from reportlab.platypus import Paragraph, SimpleDocTemplate, Spacer, Table, TableStyle, KeepTogether
 
 HERE = os.path.dirname(os.path.abspath(__file__))
-TEAM = ["Dustin Heagerty"]                     # add teammates here
+TEAM = ["Dustin Heagerty (team of one: transport and application)"]
 J = lambda n: json.load(open(os.path.join(HERE, n)))
 conf, burst, cmp_ = J("conformance_results.json"), J("burst_results.json"), J("stub_vs_transport.json")
 
@@ -150,7 +150,7 @@ s.append(P("<b>Why single-threaded?</b> All timers run inside send and recv, so 
 s.append(P("7. Files and how to run", h1))
 s.append(P("<font face='Courier'>transport.py</font> transport &nbsp; <font face='Courier'>conformance_test.py</font> checklist and burst measurement "
            "&nbsp; <font face='Courier'>canvas.py</font> application &nbsp; <font face='Courier'>PROTOCOL.md</font> specification v1 &nbsp; "
-           "<font face='Courier'>stub/transport.py</font> the stub, kept for the fallback demo &nbsp; <font face='Courier'>demo.cast</font> recording. "
+           "<font face='Courier'>stub/transport.py</font> the stub, kept for the fallback demo &nbsp; the demo recording (submitted separately as a video). "
            "Host: <font face='Courier'>python3 canvas.py host 9000</font>; client: <font face='Courier'>python3 canvas.py join HOST 9000</font>; "
            "add <font face='Courier'>TRANSPORT_LOSS=0.1 TRANSPORT_DELAY=17.5</font> in front of each command for the lossy demo."))
 
