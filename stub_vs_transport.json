@@ -1,0 +1,22 @@
+{
+ "stub": {
+  "sent": 400,
+  "cells_arrived": 370,
+  "blank": 30,
+  "host_stats": {}
+ },
+ "real": {
+  "sent": 400,
+  "cells_arrived": 400,
+  "blank": 0,
+  "host_stats": {
+   "rtt_ms": 0.118,
+   "sent": 400,
+   "received": 0,
+   "resent": 391,
+   "dropped": 79,
+   "rto_ms": 400.0,
+   "queued": 1
+  }
+ }
+}

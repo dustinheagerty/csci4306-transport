@@ -1,0 +1,59 @@
+{
+ "loss": "0.1",
+ "results": [
+  {
+   "case": 1,
+   "name": "1-byte message arrives unchanged",
+   "status": "PASS",
+   "detail": ""
+  },
+  {
+   "case": 2,
+   "name": "1024-byte message arrives unchanged",
+   "status": "PASS",
+   "detail": ""
+  },
+  {
+   "case": 3,
+   "name": "1025-byte message raises ValueError, nothing sent",
+   "status": "PASS",
+   "detail": ""
+  },
+  {
+   "case": 4,
+   "name": "1000 messages back to back, in order, once each",
+   "status": "PASS",
+   "detail": "7.1s, resent 828, dropped 980"
+  },
+  {
+   "case": 6,
+   "name": "recv(timeout=0.05) with no traffic returns None in ~50 ms",
+   "status": "PASS",
+   "detail": "50-50 ms"
+  },
+  {
+   "case": 5,
+   "name": "three peers at once; each receives only its own messages",
+   "status": "PASS",
+   "detail": "peers [1, 2, 3]"
+  },
+  {
+   "case": 7,
+   "name": "silent peer reported closed; other peers keep working",
+   "status": "PASS",
+   "detail": "closed after ~6s, 87 msgs to the live peer"
+  },
+  {
+   "case": "8-sim",
+   "name": "rtt_ms on a simulated 35 ms path is within 2x of 35 ms",
+   "status": "PASS",
+   "detail": "rtt_ms=35.9"
+  },
+  {
+   "case": 8,
+   "name": "rtt_ms within 2x of ping (another cluster)",
+   "status": "SKIP",
+   "detail": "run with --remote HOST PORT against a classmate's VM"
+  }
+ ]
+}

@@ -1,0 +1,4 @@
+100 messages back to back (time until the receiver confirms all 100)
+  RTT   0.0 ms   stop-and-wait 0.00s   window of 8 0.00s   speed-up x1.0
+  RTT  35.0 ms   stop-and-wait 3.56s   window of 8 0.46s   speed-up x7.7
+  RTT  55.0 ms   stop-and-wait 5.55s   window of 8 0.72s   speed-up x7.7
