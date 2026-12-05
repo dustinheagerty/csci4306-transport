@@ -22,7 +22,7 @@
    "case": 4,
    "name": "1000 messages back to back, in order, once each",
    "status": "PASS",
-   "detail": "0.5s, resent 0, dropped 0"
+   "detail": "0.4s, resent 0, dropped 0"
   },
   {
    "case": 6,
@@ -46,7 +46,7 @@
    "case": "8-sim",
    "name": "rtt_ms on a simulated 35 ms path is within 2x of 35 ms",
    "status": "PASS",
-   "detail": "rtt_ms=36.0"
+   "detail": "rtt_ms=35.6"
   },
   {
    "case": 8,
@@ -78,7 +78,7 @@
    "case": 4,
    "name": "1000 messages back to back, in order, once each",
    "status": "PASS",
-   "detail": "7.1s, resent 828, dropped 980"
+   "detail": "7.2s, resent 864, dropped 924"
   },
   {
    "case": 6,
@@ -102,7 +102,7 @@
    "case": "8-sim",
    "name": "rtt_ms on a simulated 35 ms path is within 2x of 35 ms",
    "status": "PASS",
-   "detail": "rtt_ms=35.9"
+   "detail": "rtt_ms=35.3"
   },
   {
    "case": 8,
@@ -134,7 +134,7 @@
    "case": 4,
    "name": "1000 messages back to back, in order, once each",
    "status": "PASS",
-   "detail": "17.7s, resent 1817, dropped 2284"
+   "detail": "24.3s, resent 2205, dropped 2660"
   },
   {
    "case": 6,
@@ -152,13 +152,13 @@
    "case": 7,
    "name": "silent peer reported closed; other peers keep working",
    "status": "PASS",
-   "detail": "closed after ~6s, 74 msgs to the live peer"
+   "detail": "closed after ~6s, 61 msgs to the live peer"
   },
   {
    "case": "8-sim",
    "name": "rtt_ms on a simulated 35 ms path is within 2x of 35 ms",
    "status": "PASS",
-   "detail": "rtt_ms=35.7"
+   "detail": "rtt_ms=35.3"
   },
   {
    "case": 8,
